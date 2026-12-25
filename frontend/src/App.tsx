@@ -13,6 +13,7 @@ import { CommunityPrompt } from "./components/Community";
 
 const Docs = lazy(() => import("./pages/Docs").then((m) => ({ default: m.Docs })));
 const FitTrack = lazy(() => import("./pages/FitTrack").then((m) => ({ default: m.FitTrack })));
+const AdSelect = lazy(() => import("./pages/AdSelect").then((m) => ({ default: m.AdSelect })));
 const Projects = lazy(() => import("./pages/app/Projects").then((m) => ({ default: m.Projects })));
 const Workspace = lazy(() => import("./pages/app/Workspace").then((m) => ({ default: m.Workspace })));
 const Billing = lazy(() => import("./pages/app/Billing").then((m) => ({ default: m.Billing })));
@@ -53,6 +54,7 @@ export function App() {
         <Route path="/pricing" element={<PricingPublic />} />
         <Route path="/docs" element={<Docs />} />
         <Route path="/fittrack" element={<FitTrack />} />
+        <Route path="/adselect" element={<AdSelect />} />
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
         <Route path="/signup" element={<Register />} />
